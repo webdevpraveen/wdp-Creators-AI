@@ -10,19 +10,23 @@ WDP - Creators scrapes your Instagram reels and competitor reels, transcribes au
 
 ### 1. Unified Dashboard
 A central hub presenting high-level engagement metrics, consistency tracking, recent reels list, trending audios, and a dynamically computed Creator Score (B+ to A+).
-> ![Dashboard Showcase]
+> <img width="1871" height="2016" alt="image" src="https://github.com/user-attachments/assets/f4f330ba-5792-4667-bbd7-37a60eac31db" />
+
 
 ### 2. Content DNA & Analysis
 Breaks down your reels' exact Hook Type, Emotional Triggers, and CTAs. Visualizes average engagement across hook formats to highlight what is driving your views.
-> ![Content DNA Screenshot]
+> <img width="1888" height="2081" alt="image" src="https://github.com/user-attachments/assets/fb49e703-7471-4bf2-bcbd-8c81e955080b" />
+
 
 ### 3. Competitor Intelligence
 Scrapes and transcribes competitor reels, mapping their hook formulas, CTAs, and posting schedules. Spot content gaps and steal patterns that are already going viral in your niche.
-> ![Competitor Intel Screenshot]
+> <img width="1874" height="965" alt="image" src="https://github.com/user-attachments/assets/575f9e64-8127-4cf5-b52a-6820d1fbbd6b" />
+
 
 ### 4. AI Reel Ideas & Hook DNA
 Generates target hooks and content angles tailored to your brand, leveraging your historically successful hooks combined with current competitor trends.
-> ![Reel Ideas Screenshot]
+> <img width="1887" height="1896" alt="image" src="https://github.com/user-attachments/assets/4e7f27c5-bcc7-4f16-a046-320324eb7f0c" />
+
 
 ### 5. 30-Day Content Calendar
 Creates a full 30-day, day-by-day posting calendar. Llama 3.3 generates original, Hindi/Hinglish-friendly scripts including Hook, Body Steps, CTA, and Why It Works.
